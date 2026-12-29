@@ -1,0 +1,1 @@
+{ "name":"Orbeliq", "short_name":"Orbeliq", "start_url":"./", "scope":"./", "display":"standalone", "background_color":"#0E142F", "theme_color":"#0E142F", "icons":[{ "src":"icone.png", "sizes":"512x512", "type":"image/png" }] }
